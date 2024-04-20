@@ -1,0 +1,3 @@
+# Introdução
+
+Esta wiki visa apresentar um esboço conciso de um produto mínimo viável (MVP) para a solução em questão. O esboço inclui a definição de uma pilha tecnológica, as justificativas para sua escolha e alternativas viáveis. Além disso, contém um rol de funcionalidades com descrições detalhadas, esboçando um produto mínimo que está pronto para ser lançado em produção e sujeito a melhorias contínuas.
